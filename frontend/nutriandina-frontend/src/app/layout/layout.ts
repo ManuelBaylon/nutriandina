@@ -2,14 +2,14 @@ import { ChangeDetectorRef, Component } from '@angular/core';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { filter } from 'rxjs';
 import { ButtonModule } from 'primeng/button';
-import { Home, User, Users, Book, Building, Sitemap, Trophy, Gift, Apple, List, Cog } from '@primeicons/angular';
+import { Home, User, Users, Book, Building, Sitemap, Trophy, Gift, Apple, List, Cog, Plus } from '@primeicons/angular';
 import { ApiService } from '../../services/api.service';
 import { AuthenticationToken } from '../../services/auth.service';
 import { Menu } from '../../model/menu.model';
 
 @Component({
   imports: [RouterOutlet, RouterLink, RouterLinkActive, ButtonModule,
-            Home, User, Users, Book, Building, Sitemap, Trophy, Gift, Apple, List, Cog],
+            Home, User, Users, Book, Building, Sitemap, Trophy, Gift, Apple, List, Cog, Plus],
   selector: 'app-layout',
   styleUrl: './layout.css',
   templateUrl: './layout.html',
@@ -37,10 +37,6 @@ export class LayoutComponent {
       this.items = x.sort((a, b) => a.orden - b.orden);
       this.cdr.detectChanges();
     });
-  }
-
-  irAMenu() {
-    this.router.navigate(['/menu']);
   }
 
   logout() {

@@ -25,9 +25,11 @@
           <span>{{ item.texto }}</span>
         </a>
       }
+      <a class="menu-item" routerLink="/menu" routerLinkActive="activo">
+        <svg data-p-icon="plus" [size]="20"></svg>
+        <span>Agregar enlace</span>
+      </a>
     </nav>
-
-    <p-button label="+ Agregar enlace" severity="secondary" [outlined]="true" size="small" (onClick)="irAMenu()" />
 
     <div class="menu-pie">
       <p-button label="Cerrar sesión" severity="secondary" [outlined]="true" size="small" (onClick)="logout()" />
