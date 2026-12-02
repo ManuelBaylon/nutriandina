@@ -4,8 +4,7 @@
 .menu-lateral {
   width: 220px; padding: 16px;
   display: flex; flex-direction: column;
-  background: white; color: black;
-  border-right: 1px solid #ddd;
+  background: var(--verde); color: white;
 }
 .sitio-titulo { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
 .sitio-titulo h3 { margin: 0; font-size: 1rem; }
@@ -13,13 +12,18 @@
 .menu-contenido { flex: 1; }
 .menu-item {
   display: flex; align-items: center; gap: 6px;
-  padding: 4px 0; margin-left: 8px;
-  color: black; text-decoration: none;
+  padding: 6px 8px; margin-bottom: 2px;
+  border-radius: 6px;
+  color: white; text-decoration: none;
 }
-.menu-item:hover { text-decoration: underline; }
-.menu-item.activo { font-weight: bold; }
+.menu-item:hover { background: rgba(255, 255, 255, 0.15); }
+.menu-item.activo { font-weight: bold; background: rgba(255, 255, 255, 0.25); }
 
 .menu-pie { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; font-size: 0.85rem; }
+.menu-pie ::ng-deep .p-button {
+  background: transparent; color: white; border: 1px solid white;
+}
+.menu-pie ::ng-deep .p-button:hover { background: rgba(255, 255, 255, 0.15); color: white; }
 
 .principal { flex: 1; min-width: 0; background: white; }
 .contenido { padding: 20px; }
